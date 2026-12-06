@@ -48,6 +48,10 @@ next-env.d.ts
 .media-free-release*/
 .release-guard-test-*/
 
+# Local EVENTSible continuity payloads. Manifests and payloads are transferred
+# through the approved checkpoint channel, never committed with application code.
+.eventsible/checkpoints/
+
 # Generated Cloudflare QA artifacts
 .open-next/
 .wrangler/

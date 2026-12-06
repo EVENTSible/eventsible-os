@@ -27,6 +27,7 @@
     "test:migration-history": "node scripts/verify-migration-history.mjs",
     "guard:local-supabase-ci": "node scripts/guard-local-supabase-ci.mjs",
     "test:site-studio:two-app-local": "node scripts/site-studio-two-app-local-verify.mjs",
+    "continuity:wip": "node scripts/eventsible-wip-snapshot.mjs",
     "release:prepare": "node scripts/prepare-media-free-release.mjs",
     "cf:build": "node scripts/cloudflare-qa.mjs build",
     "cf:dry-run": "node scripts/cloudflare-qa.mjs dry-run",
