@@ -7,3 +7,11 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# EVENTSible shared operating rules
+
+Before any EVENTSible task, read [docs/README.md](docs/README.md) and [the shared build and delivery rules](docs/decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md).
+
+Every changed workflow needs a source-accurate versioned operator guide and a safe resumable checkpoint. Existing owner media on local/removable drives is approved for internal indexing, testing and playback; do not repeat track-level permission checks. Preserve originals, current ownership boundaries, live-event controls and explicit release/data approval gates. Report current source, Preview, Production and physical verification separately.
+
+Keep the framework-generated instruction block above intact.

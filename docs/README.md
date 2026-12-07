@@ -12,6 +12,14 @@ This folder is the source of truth for cross-system EVENTSible documentation. Ap
 
 Current Site Studio release-safety gate: [October 25 backup, deployment-control and schema-grant audit](integrations/SITE_STUDIO_RELEASE_SAFETY_2026-10-25.md). The selected target remains [existing Vercel Pro projects](integrations/SITE_STUDIO_VERCEL_PRO_2026-10-23.md). Earlier [Free hosting isolation evidence](integrations/SITE_STUDIO_ISOLATION_2026-10-23.md) remains historical.
 
+## Shared operating rules and operator help
+
+- [December 7 shared build and delivery rules](decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md)
+- [HQ operator guide: current Production and pending Preview differences](operations/HQ_OPERATOR_GUIDE_2026-12-07.md)
+- [Operator guide template](operations/OPERATOR_GUIDE_TEMPLATE.md)
+
+These are policy and operator-help additions. The dated release evidence below remains historical and is not reverified by this documentation change.
+
 ## Current Production Release Evidence
 
 Current Site Studio Preview work: [Vercel Pro release verification](integrations/SITE_STUDIO_VERCEL_PRO_2026-10-23.md). This does not change Production status.
