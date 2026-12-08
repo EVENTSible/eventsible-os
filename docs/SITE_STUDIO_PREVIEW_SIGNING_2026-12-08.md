@@ -21,6 +21,13 @@ automation credential. The latter only carries the server verification request
 through deployment protection and must be revoked after QA. Never expose either
 secret in browser variables, draft payloads, logs, URLs or committed files.
 
+The stable authenticated HQ alias also needs its exact server-only origin in
+EVENTSIBLE_SITE_STUDIO_OWNER_PREVIEW_URL. Preview issuance may use that exact
+reviewed Vercel origin alongside the immutable deployment origin. Arbitrary
+aliases, foreign origins, paths, credentials and query strings remain rejected;
+Production ignores this Preview alias setting. This avoids moving the operator
+to a new login hostname for each prepared deployment.
+
 Acceptance: tests cover Preview key isolation, missing-key denial, Production
 selection, local compatibility and existing capability tamper/audience/expiry
 checks. Run tests, lint, types, build and audit; then check actual hosted frame
