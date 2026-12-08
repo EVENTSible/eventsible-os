@@ -104,7 +104,7 @@ export function SiteStudioVisualPreview({
         }),
       });
       if (!response.ok)
-        throw new Error("Owner preview authorization unavailable");
+        throw new Error(`Owner preview authorization unavailable (${response.status})`);
       const result = await response.json();
       if (
         typeof result.capability !== "string" ||
@@ -148,7 +148,13 @@ export function SiteStudioVisualPreview({
         form.remove();
         input.value = "";
       })
-      .catch(fail);
+      .catch((error) => {
+        console.warn(
+          "Site Studio private preview bootstrap failed:",
+          error instanceof Error ? error.message : "Unknown bootstrap failure",
+        );
+        fail();
+      });
     const renew = setInterval(() => {
       void capability()
         .then((token) => {
