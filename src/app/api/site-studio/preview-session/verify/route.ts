@@ -3,6 +3,7 @@ import {
   exactOrigin,
   readPreviewBody,
   verifyStudioCapability,
+  studioSigningSecret,
 } from "@/lib/site-studio-preview-session.mjs";
 
 export const runtime = "nodejs";
@@ -25,7 +26,7 @@ export async function POST(request: NextRequest) {
     const context = verifyStudioCapability(
       text,
       audience,
-      process.env.SUPABASE_SERVICE_ROLE_KEY,
+      studioSigningSecret(),
     );
     if (!context) throw new Error("Invalid capability");
     // Only the signed exact audience can read this non-secret bootstrap context.
