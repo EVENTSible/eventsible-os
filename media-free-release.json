@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sourceHead": "093819a5f3c533643e3c039be218d0108b4f98c4",
-  "sourceTree": "639490c4fc4ff8af5d7e12b9be03cc537a22642b",
+  "sourceHead": "a94ab830faf6f228293dd2588f798cc0199ba26e",
+  "sourceTree": "2cc542543fbdd709a70dcd76cefcab9b816a895d",
   "packageName": "eventsible-os-admin",
   "excludedMedia": [
     {
@@ -37,7 +37,7 @@
     "docs/LOVABLE_EVENT_BUILDER_INTEGRATION.md": "b007bf6e6c5081a609552c2a6d967b7cf53f79d98610ae65752a997fdd7468cf",
     "docs/README.md": "3008011150d8533b395cf397030dac246a698dbb5a9d6b0f3b8b30e1b4c66fc8",
     "docs/SITE_STUDIO_HOSTED_PRIVATE_PREVIEW_2026-10-28.md": "11dce3618c536875f41a8ea964eb18c0149414b725852a708d066dbf47cca4ea",
-    "docs/SITE_STUDIO_PREVIEW_SIGNING_2026-12-08.md": "18427588f5696b8e510426d9582b760b0244d9b8b2b016b336fe5da03b0c77da",
+    "docs/SITE_STUDIO_PREVIEW_SIGNING_2026-12-08.md": "85864a9c6f4299802fffd61c86c17fb3fe0d6508469128e3f6ebca13787956ba",
     "docs/apps/EVENTSIBLE_APP_LANE_SUMMARIES.md": "1e30435fd75d9a6d0d508bcd6620d94d4b71f78cf452ca554c8bbbcf8e518cf2",
     "docs/architecture/EVENTSIBLE_AUTH_AND_SECURITY_BOUNDARIES.md": "e008b3f211533511ffafe1a02fdb76fcc6270ff630e3f50db20ce29f7f2658d8",
     "docs/architecture/EVENTSIBLE_DATA_FLOW_OVERVIEW.md": "de8d9963e84e4d0118cfaac9bee8902fb7f365aacf4c9884343aef8c4690b0d2",
@@ -274,7 +274,7 @@
     "src/contracts/request-auth-scope.test.mjs": "3eabb89ab0ad7b282bcbbf1e54f9d0d7774ad566fdb4773c30c4bb93c3d630cb",
     "src/contracts/site-studio-editor-revision.test.mjs": "026a3a66dca00cbd992cd79ac8cc6f2d0db4f202db26e82da406dcf08c647fad",
     "src/contracts/site-studio-migration-package.test.mjs": "b5a8e1949df565ec007ec4c51b9beca72094683ae2f0dad8acdd76363b2cc576",
-    "src/contracts/site-studio-preview-session.test.mjs": "a6ea9faf12c1776a882c5f38443f7821a6f901f0561c09af97708370bdc3fffc",
+    "src/contracts/site-studio-preview-session.test.mjs": "14cfe595fd5f4b10b73cd0edef77b534a142db576665bd74a668650ccff809bc",
     "src/contracts/site-studio-public-link.test.mjs": "f8bdd5d5d3868b365f33c16642b6312c1c0172c602b850056093cc8bb1ac1be1",
     "src/contracts/site-studio-sequence-grants.test.mjs": "a6e2ab24c51fd1df49cf59576cfad99afbbc24cc989139197ae6e05ec96a2c76",
     "src/contracts/site-studio-workspace.test.mjs": "199302d6d94ef30e7fba1eb0b29becd19b0cc75db22ae411a314688475089656",
@@ -319,7 +319,7 @@
     "src/lib/request-auth-scope.ts": "312e3cd73937bf16ec0b935556e18d1480ae65a60287cf5e790c3e0a0eff4ef7",
     "src/lib/revision-time.ts": "375393bfff56e38a0f63247292c6ec0176e2128ce3a47e6b1f40e2ccc49b4cb0",
     "src/lib/site-studio-editor-revision.mjs": "5998e6535f1620014d421e140e9f009011e1de930da5f55b346526d3838f2b1f",
-    "src/lib/site-studio-preview-session.mjs": "64d2cf7432fa65947f6655cd79b8bf4b2ecc77608beb41866326824cd77e4d87",
+    "src/lib/site-studio-preview-session.mjs": "45b97303842aa4ac5bcd8578523cddd25ff2096b04f52234202f93ec198698e2",
     "src/lib/site-studio-public-link.mjs": "84f2ed692f85f4cbcc2241991018bcb9754f80590f251736f7861effd4fe1ed1",
     "src/lib/site-studio-workspace.mjs": "9a780c8ce611e33243ad2e97308e27df32ec0a58309ed04622660a18ef9f5bb7",
     "src/lib/staff-auth.mjs": "edbb4c30b7168e9569361551707ecab19472e5969b54dd0139ebd0e7a2300c78",

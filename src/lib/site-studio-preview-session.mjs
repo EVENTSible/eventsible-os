@@ -54,8 +54,14 @@ export function studioFrameOrigin(env = process.env) {
 export function allowedStudioIssuer(origin, env = process.env) {
   const exact = exactOrigin(origin);
   if (!exact) return false;
+  const previewIssuer = exactOrigin(env.EVENTSIBLE_SITE_STUDIO_OWNER_PREVIEW_URL);
   return (
     (env.VERCEL_ENV === "production" && exact === "https://eventsible.biz") ||
+    (env.VERCEL_ENV === "preview" &&
+      previewIssuer &&
+      new URL(previewIssuer).hostname.startsWith("eventsible-") &&
+      new URL(previewIssuer).hostname.endsWith(".vercel.app") &&
+      exact === previewIssuer) ||
     (!!env.VERCEL_URL && exact === exactOrigin(`https://${env.VERCEL_URL}`))
   );
 }
