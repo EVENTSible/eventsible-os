@@ -5,6 +5,7 @@ import {
   issueStudioCapability,
   readPreviewBody,
   studioFrameOrigin,
+  studioSigningSecret,
   verifyStudioCapability,
 } from "../lib/site-studio-preview-session.mjs";
 const secret = "synthetic-test-only-preview-signing-key",
@@ -15,6 +16,24 @@ const request = {
   channel: "11111111-1111-4111-8111-111111111111",
   frameNonce: "22222222-2222-4222-8222-222222222222",
 };
+test("Preview signing uses a dedicated key and never falls back to database authority", () => {
+  const env = {
+    VERCEL_ENV: "preview",
+    EVENTSIBLE_SITE_STUDIO_PREVIEW_SIGNING_SECRET: secret,
+    SUPABASE_SERVICE_ROLE_KEY: "synthetic-database-key-not-for-preview",
+  };
+  assert.equal(studioSigningSecret(env), secret);
+  const issued = issueStudioCapability(request, studioSigningSecret(env), now);
+  assert.ok(verifyStudioCapability(issued.capability, request.audience, secret, now));
+  assert.equal(verifyStudioCapability(issued.capability, request.audience, env.SUPABASE_SERVICE_ROLE_KEY, now), null);
+  assert.equal(studioSigningSecret({ VERCEL_ENV: "preview", SUPABASE_SERVICE_ROLE_KEY: env.SUPABASE_SERVICE_ROLE_KEY }), undefined);
+  assert.throws(() => issueStudioCapability(request, studioSigningSecret({ VERCEL_ENV: "preview" }), now));
+});
+test("Production and disposable local signing retain their existing key selection", () => {
+  const env = { SUPABASE_SERVICE_ROLE_KEY: "synthetic-existing-runtime-key", EVENTSIBLE_SITE_STUDIO_PREVIEW_SIGNING_SECRET: secret };
+  assert.equal(studioSigningSecret({ ...env, VERCEL_ENV: "production" }), env.SUPABASE_SERVICE_ROLE_KEY);
+  assert.equal(studioSigningSecret(env), env.SUPABASE_SERVICE_ROLE_KEY);
+});
 test("Owner rendering capability is bounded to audience, frame, channel and 90 seconds; contains no session/draft", () => {
   const token = issueStudioCapability(request, secret, now);
   const context = verifyStudioCapability(
