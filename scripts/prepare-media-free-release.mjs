@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import cp from 'node:child_process';
 import crypto from 'node:crypto';
+import { APPROVED_PUBLIC_ASSETS, verifyApprovedPublicAssets } from './approved-public-assets.mjs';
 const root=process.cwd();
 const name=process.argv[2] || '.media-free-release';
 if(!/^\.media-free-release(?:-[a-z0-9-]+)?$/.test(name)) throw Error('Destination must be a new .media-free-release directory directly inside this repository');
@@ -11,11 +12,13 @@ const git=(args)=>cp.execFileSync('git',['-c','safe.directory=*',...args],{cwd:r
 const head=git(['rev-parse','HEAD']);
 const files=git(['ls-files']).split('\n').filter(f=>!/(^|\/)\.env/.test(f));
 const binary=/\.(jpe?g|webp|png|gif|mp[34]|wav|ico|avif|mov|webm|ogg|flac)$/i;
-const removed=files.filter(f=>binary.test(f));
+verifyApprovedPublicAssets(root);
+for(const file of Object.keys(APPROVED_PUBLIC_ASSETS)) if(!files.includes(file)) throw Error('Approved public asset is not tracked: '+file);
+const removed=files.filter(f=>binary.test(f)&&!Object.hasOwn(APPROVED_PUBLIC_ASSETS,f));
 const replacements=removed.map(f=>[f.startsWith('public/')?'/'+f.slice(7):f.startsWith('src/')?'@/'+f.slice(4):null, f.startsWith('public/')?'/media-free.svg':'@/assets/media-free.svg']).filter(([a])=>a);
 fs.mkdirSync(out);
 for(const f of files){
- if(binary.test(f))continue;
+ if(binary.test(f)&&!Object.hasOwn(APPROVED_PUBLIC_ASSETS,f))continue;
  if(f.startsWith('.git/') || /(^|\/)\.env/.test(f)) throw Error('Unexpected private input');
  const target=path.join(out,f);if(!target.startsWith(out+path.sep))throw Error('Bad source path');
  fs.mkdirSync(path.dirname(target),{recursive:true});let bytes=fs.readFileSync(path.join(root,f));
@@ -29,5 +32,5 @@ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" view
 fs.mkdirSync(path.join(out,'public'),{recursive:true});fs.writeFileSync(path.join(out,'public/media-free.svg'),svg);
 if(fs.existsSync(path.join(out,'src/assets')))fs.writeFileSync(path.join(out,'src/assets/media-free.svg'),svg);
 const sha=f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,f))).digest('hex');
-fs.writeFileSync(path.join(out,'media-free-release.json'),JSON.stringify({version:1,sourceHead:head,sourceTree:git(['rev-parse','HEAD^{tree}']),packageName:JSON.parse(fs.readFileSync('package.json')).name,excludedMedia:removed.map(f=>({path:f,sha256:sha(f)})),preparedInputs:Object.fromEntries(files.filter(f=>!binary.test(f)).map(f=>[f,sha(f)]))},null,2));
-console.log('Prepared media-free release input: '+name+'; '+removed.length+' binary assets excluded; originals preserved.');
+fs.writeFileSync(path.join(out,'media-free-release.json'),JSON.stringify({version:1,sourceHead:head,sourceTree:git(['rev-parse','HEAD^{tree}']),packageName:JSON.parse(fs.readFileSync('package.json')).name,approvedPublicAssets:Object.entries(APPROVED_PUBLIC_ASSETS).map(([path,sha256])=>({path,sha256})),excludedMedia:removed.map(f=>({path:f,sha256:sha(f)})),preparedInputs:Object.fromEntries(files.filter(f=>!binary.test(f)).map(f=>[f,sha(f)]))},null,2));
+console.log('Prepared media-free release input: '+name+'; '+removed.length+' other binary assets excluded; exact reviewed logo and four photos retained; originals preserved.');

@@ -49,13 +49,25 @@ export default function HomePage() {
             <a className="front-door-text-link" href="tel:+15742745213">Call or text <strong>(574) 274-5213</strong></a>
           </div>
         </div>
-        <aside className="front-door-hero-poster" aria-label="EVENTSible promise"><span>Party Time, Excellent!</span><strong>One team.<br />More ways to celebrate.</strong><p>From the first idea to the final song, we help the plan and the party work together.</p></aside>
+        <figure className="front-door-real-hero">
+          <Image src="/media/real/eventsible-outdoor-event.jpg" alt="Outdoor EVENTSible activity stations and branded event tents" width={1640} height={923} sizes="(max-width: 900px) 100vw, 44vw" preload />
+          <figcaption>Real setups. Creative experiences. One EVENTSible team.</figcaption>
+        </figure>
       </section>
 
       <section className="front-door-one-sheet" aria-labelledby="services-title">
         <div className="front-door-section-heading"><p className="front-door-kicker">What we bring</p><h2 id="services-title">The entertainment lineup—and the team behind it.</h2><p>Shape a single service or a multi-experience package around your event. Find complete service details at <a href="https://eventsible.info">eventsible.info</a>.</p></div>
         <div className="front-door-service-grid">{services.map(([title, description], index) => <article key={title}><span>{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p>{description}</p></div></article>)}</div>
         <div className="front-door-benefits" aria-label="Why work with EVENTSible"><span>One adaptable team</span><span>Flexible event packages</span><span>Interactive guest experiences</span><span>Planning + event-day support</span></div>
+      </section>
+
+      <section className="front-door-real-moments" aria-labelledby="real-moments-title">
+        <div className="front-door-section-heading"><p className="front-door-kicker">Real people. Real EVENTSible.</p><h2 id="real-moments-title">The team and the details that bring it together.</h2></div>
+        <div className="front-door-photo-grid">
+          <figure><Image src="/media/real/eventsible-team.jpg" alt="Three EVENTSible team members in matching purple branded shirts" width={1096} height={1462} sizes="(max-width: 700px) 100vw, 33vw" /><figcaption>Meet the EVENTSible crew</figcaption></figure>
+          <figure><Image src="/media/real/eventsible-custom-creations.jpg" alt="An EVENTSible custom apparel and mug display under an event tent" width={1640} height={923} sizes="(max-width: 700px) 100vw, 33vw" /><figcaption>Custom Creations at an event</figcaption></figure>
+          <figure><Image src="/media/real/eventsible-event-setup.jpg" alt="EVENTSible branded event setup under a blue canopy" width={1230} height={923} sizes="(max-width: 700px) 100vw, 33vw" /><figcaption>Setting the space for the experience</figcaption></figure>
+        </div>
       </section>
 
       <section className="front-door-pathways" aria-labelledby="pathways-title">

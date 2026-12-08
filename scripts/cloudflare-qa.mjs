@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import cp from "node:child_process";
+import { isApprovedPublicBuildAsset } from "./approved-public-assets.mjs";
 const [action,lane,...flags]=process.argv.slice(2);
 const hq=JSON.parse(fs.readFileSync("package.json")).name==="eventsible-os-admin";
 if(!["build","dry-run","deploy","disable"].includes(action)||!(hq?["hq"]:["public","builder"]).includes(lane))throw Error("Expected approved QA action and lane");
@@ -56,7 +57,7 @@ if(action==="dry-run")run(wrangler,["deploy","--dry-run","--config","wrangler.qa
 if(action==="deploy"||action==="disable"){
  // Never upload private credentials or binary source media in a release artifact.
  const secrets=[process.env.SUPABASE_SERVICE_ROLE_KEY,process.env.RESEND_API_KEY].filter(Boolean);
- function scan(d){for(const x of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,x.name);if(x.isDirectory())scan(p);else{if(/\.(jpe?g|webp|png|gif|mp[34]|wav|ico|avif|mov|webm|ogg|flac)$/i.test(p))throw Error("Binary media denied");const b=fs.readFileSync(p);if(secrets.some(s=>b.includes(Buffer.from(s))))throw Error("Private credential in artifact");}}}
+ function scan(d){for(const x of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,x.name);if(x.isDirectory())scan(p);else{if(/\.(jpe?g|webp|png|gif|mp[34]|wav|ico|avif|mov|webm|ogg|flac)$/i.test(p)&&!isApprovedPublicBuildAsset(p))throw Error("Binary media denied");const b=fs.readFileSync(p);if(secrets.some(s=>b.includes(Buffer.from(s))))throw Error("Private credential in artifact");}}}
  scan(hq?".open-next":".output");
  run(wrangler,action==="disable"?["triggers","deploy","--config","wrangler.qa.json"]:["deploy","--config","wrangler.qa.json"]);
 }
