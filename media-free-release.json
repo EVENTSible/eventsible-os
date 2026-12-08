@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sourceHead": "a94ab830faf6f228293dd2588f798cc0199ba26e",
-  "sourceTree": "2cc542543fbdd709a70dcd76cefcab9b816a895d",
+  "sourceHead": "f53bb16c5cd767f58665d54f9cfaf9a20c946642",
+  "sourceTree": "3bd9ccca0418f76b09ebb73214e7e3ce9bb08643",
   "packageName": "eventsible-os-admin",
   "excludedMedia": [
     {
@@ -237,7 +237,7 @@
     "src/components/site-studio-home-editor.tsx": "b8aae232935b723dc5a32f4b3c4fa50adf97b8061ffe837068079769aa95e296",
     "src/components/site-studio-media-intake.tsx": "75913ee9e471d18e5ccd46efc0b481497b126445f40c8496d45ef49000de510f",
     "src/components/site-studio-shell.tsx": "f17f8484b0e9d60ef6135c66bf7781f70b20446ba7db809c3e1f8089918e263c",
-    "src/components/site-studio-visual-preview.tsx": "43772f024bbc381d316025af52e5f9ea2d0a2b3aea5fa2440d89e81ba41a13bb",
+    "src/components/site-studio-visual-preview.tsx": "4e601ff8382e8ea7a84d95ece7c1b29718b6791254f629ddb5e733a26ed3efd0",
     "src/components/site-studio-workspace.css": "7ddd8d95c7c40318bb1da11c308b2fcc3825e1586ec51c45167afce44f3f11f4",
     "src/components/update-password-form.tsx": "16448a30d972f77e4ae8a75007cfa7c7c6e23f90a00633977c4db5d32272dff0",
     "src/components/wedding-hero-contact.tsx": "abb5da524de5d5ff8de2b7f4e379056de928f934b3300019a263eb1dd4d1fa1c",
