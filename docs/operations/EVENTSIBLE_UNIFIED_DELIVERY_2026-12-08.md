@@ -37,7 +37,45 @@ Primary sources: [field mapping](../integrations/SITE_STUDIO_FIELD_MAPPING_2026-
 | HQ front door | Source page and pending reviewed-photo branch | No source proof this page is controlled by homepage Site Studio |
 | Private HQ and event tools | Existing OS/VINCE/Party Hub ownership | Not a generic public CMS surface; preserve roles, room protection and Player Main/Tools/Info navigation |
 
-## First complete work package: owner asset review into Site Studio
+## December 9 correction: extend the existing Asset Studio first
+This takes priority over treating Site Studio's candidate-link form as the primary review UI. The owner wants the existing fast/gamified asset checker extended to all reviewable media and relevant Drive material. Site Studio is a downstream publishing consumer.
+
+### Recover before implementing
+Prior report-backs identify Asset Studio V1 at C:\Users\itsTr\.codex\worktrees\asset-studio-v1\eventsible-os, branch codex/asset-studio-v1, local commit f68803b6cc2abb41831a0aef8ae1c4f7ceca21dc, route http://127.0.0.1:3137/admin/asset-studio and local report docs/integrations/ASSET_STUDIO_V1_REPORT_2026-12-02.md. Historical root-checkout references also exist; inspect git worktree list rather than overwriting a folder.
+
+Reported features: gallery/list, search/filter, Quick Review, bulk decisions, shortcuts, undo, persistence, conflict protection and separate approval dimensions. These are checkpoint claims, not fresh local-source verification. GitHub branch lookup currently returns404 and local-commit lookup422/no commit. No matching source was found in this cloud workspace or the bounded Drive search. Do not build a replacement from main.
+
+On the actual connected Windows executor:
+1. Verify the workspace, package, AGENTS, remote, Production branch, local/remote HEAD, baseline ancestry, worktree/dirty state and Vercel linkage. Preserve all dirty and unrelated work; never switch/reset blindly.
+2. Read the actual local report and existing implementation. Confirm launch command, port, backend/auth mode, decision persistence, media previews and catalog import scope from source, without printing env values.
+3. Inspect source/history for secrets, private previews, customer data and unsafe generated files before preparing any source-only recovery branch/snapshot. Preserve the original local branch/commit. Review automatic Preview triggers before any authorized push; no force push or Production release.
+4. Establish current parity with exact Drive/catalog IDs. Historical999-record import and1270-record comparison are stale scopes, not today's total. Research Hub remains its existing master.
+5. Extend only the smallest verified current review slice. Existing persisted decisions/undo/conflict handling must survive the change. Do not bypass real Owner auth, repoint to Production or add a new media database to rush a demo.
+
+### Photo/video review mission, proposed UI
+- A private contact sheet, initially20 items per session, with selection checkboxes, clear media type and full preview on demand.
+- Group suggestions from folder/capture-time clues are labelled suggestions. Bulk assign an existing gig/event, service and optional date; keep Unknown/Mixed and individual overrides.
+- Optional owner-supplied people labels: Team, Performer, Guests, Unknown and named person where the owner supplies it. No need to name every guest; do not infer identity from faces.
+- Batch actions: label/group, usable/hold with reason, internal readiness, publication state, favorite and next-build relevance. Keep technical readiness and public use separate.
+- Video poster/scrub preview, duration/orientation and optional playback; no autoplaying show audio. Reuse the actual private/local preview path and report unsupported/offline files honestly.
+- Apply-to-selected, visible save confirmation, Undo, conflict feedback, pause/resume and honest remaining-session progress. Do not reward clicks that do not persist a decision.
+- Use existing IDs and writeback contracts. Filenames/Drive source objects stay intact. The catalog is backing data rather than the normal operator screen.
+- Machine inspection handles hashes, formats and duplicate candidates. Human review supplies gig context, useful scenes, preferences and exceptional questions. Do not turn the entire archive into one question per entry.
+
+First real-session acceptance: twenty available photos/video items can be grouped across at least two batches; hold/unknown and corrections work; saved decisions survive refresh/restart, Undo and conflicts behave correctly; no duplicate canonical IDs appear; original files/sharing remain unchanged. Log actual results and then proceed to a larger batch. This is not a promise that every current Drive item can be verified in one sitting.
+
+### Cleanup mission
+Three separate groups: exact byte duplicates, alternate-quality/format versions, and visually similar shots. Show the retained copy, source IDs, references/pack membership, hashes, sizes and realistic reclaimable bytes before cleanup. Selected for archive/offline is not deleted. Follow existing destructive approval boundaries.
+
+Five FilmCow192kHz archives total4,104,909,202 bytes. Their48kHz counterparts total1,052,257,123 bytes. Archive hashes differ; same useful sounds and format suitability require checking before consolidation. The3,052,652,079-byte size difference is a comparison, not promised recovered space. Preserve quality masters until an approved, verified retention/offload choice is made. Existing catalog exact-duplicate groups include Enemy_Animations_Set,2D Pixel Dungeon and repeated license PDFs; their retained-peer relationships must be read back before action. No deletion occurred in this design/source review.
+
+### Next consumer
+Useful internal assets feed the existing VINCE/Party Hub/Booth/Motion/Magic Scanner contracts. Suitable public media proceeds to the existing Site Studio media/revision workflow. Research cards reuse the existing research IDs/workbook, with a separate parity review before UI writeback. Do not mistake privately sorted media for public publication.
+
+### Printed business-card front door
+Use [the reviewed Carrd funnel/copy packet](CARRD_BUSINESS_CARD_FUNNEL_2026-12-09.md). Preserve the exact printed QR URL. Carrd stays a small customer-facing entry into the current ecosystem, edited through Carrd rather than pretending Site Studio controls it.
+
+## Downstream work package: reviewed media into Site Studio
 Business result: Trav can find a useful photo and change supported website content without a chat prompt, SQL edit or developer replacing source files.
 
 Reuse OS media metadata, Drive originals, existing catalog IDs, Site Studio revisions and the published projection. Current candidate and approved records must remain canonical. Keep internal indexing approval separate from public publication. Do not re-audit each internally approved audio track.
