@@ -50,3 +50,44 @@ The 4 a.m. America/Indiana/Indianapolis coordination task consumes actual outcom
 Report changes, where builds stopped, failures, source timestamps, guide/checkpoint gaps and today's top three actions. Separate unattended review, separately configured bounded coding, hands-on device QA and approval-gated work.
 One coordinator does not create working integrations or laptop access. Preserve current trackers and individual task write boundaries.
 Use PRODUCTION VERIFIED, LIVE, IMPLEMENTED, PARTIAL, PLANNED, DEFERRED, HISTORICAL, SUPERSEDED, NEEDS VERIFICATION and SOURCE NOT ACCESSIBLE precisely. Distinguish Production, Preview, local and physical evidence. Never claim full chat coverage from excerpts.
+
+
+## Owner operating correction, December 8, 2026
+This supplements the original directive. Its original date and evidence checkpoint remain historical. The goal is a usable company operating system, with self-service editing and review, not a collection of reports or an assurance that every chat/device is connected.
+
+### One accountable workflow
+Keep the current sources of truth: Drive originals plus existing Asset Catalog/Media Review; the single Research and Feature Hub workbook; OS canonical business/media records; existing Build Hub/Continuity records; repository source/PR/CI history and deployment evidence. Use their stable IDs and links. Do not introduce another master tracker or replacement application.
+
+Every handoff must identify its source timestamp, actual outcome, receiving canonical record, next responsible consumer/executor, dependency and observable completion result. Preserve the distinction between captured, triaged, assigned, safely preserved, committed, tested, Preview, approved release, operator verified and closed. A completed task run can still have a blocked result. A report or scheduled job does not establish integration or successful delivery.
+
+### Drive filing and asset organization
+The existing Drive Watch may now reconcile the existing Asset Catalog and file up to 20 verified intake items per run into established, unambiguous folders, aiming for at least three where eligible. Preserve filenames, Drive IDs, bytes, modification times, originals, unrelated parents and sharing. Match exact IDs first. For large archives, consume existing complete integrity manifests and require current name/size/SHA-256 agreement; do not repeatedly rescan unchanged packages.
+
+Read current catalog cell structure and source/destination metadata before writing. Update the existing row or add a row only for an absent exact ID. Move using parent changes, then verify the unchanged file identity/content and new parent and reconcile the catalog path. On uncertainty stop the item, read back, report partial state, and do not repeat a mutation blindly. Do not create folders, delete, overwrite or bulk-rename originals. Use descriptive titles, service/event grouping, tags and proposed labels to improve findability.
+
+The photo goal is a sorted, searchable, owner-reviewable library, with date/event/service where evidenced, orientation, quality, source ID, usage state and next action. Do not infer event identity or identify a person from a face. Internal review approval and public publication are separate. The owner chooses editorial photos through the intended tool. A few photos placed in code are a temporary website improvement, not delivery of the media workflow.
+
+Intact filing, successful CRC checks, decoding, application compatibility, event rehearsal and public publication are separate outcomes. Remaining usability checks belong with the filed catalog record and must not leave a technically verified, clearly routable archive permanently in intake.
+
+### Site Studio and quick review
+Build on the existing OS Site Studio, media records and public-content contract. The current source supports selected Classic homepage text, a hero image, up to three gallery images, six optional section controls, and limited Power welcome/subtitle fields. It is not a site-wide content manager. Its Drive form queues private candidate links; source currently has no complete owner-facing candidate approval/rendition workflow. Hosted private rendering remains unverified. Existing hardcoded photo derivatives do not prove the owner can replace them in the editor.
+
+The next delivery target is a single end-to-end owner workflow: find a labeled source item, inspect its preview/provenance and intended use, select or hold it, produce/reuse a suitable rendition through an explicitly authorized path, attach it to supported content, save a private draft, preview desktop/mobile, publish the exact saved revision when approved, verify the consumer and restore the prior revision. No SQL, code edit or chat prompt should be required for routine editing after delivery.
+
+Define page-by-page coverage before claiming the website is editable. Homepage Classic/Power, services, packages, portfolio/media, contact/inquiry and other active public routes, Builder-owned content, and HQ front-door content require explicit supported/unsupported fields and acceptance checks. Pricing/calculation, business records, auth, room controls and protected navigation remain with their existing owners, not arbitrary CMS controls. Prioritize useful incremental coverage and keep unsupported areas visible.
+
+Quick asset review should support preview, descriptive label, service/build/event grouping, selection/hold reason, internal readiness versus public publication state, source ID and next action using existing records. Reuse approved internal media across builds without new track-level permission gates. An inaccessible local drive, corrupt codec or incompatible model is a technical blocker, not unknown owner permission.
+
+### Practical morning coordination
+Lead with no more than 200 plain-language words: what now works, what still does not, what the system handled and at most three actions genuinely needing Trav. Each owner action needs purpose, estimated effort, exact accessible screen/link, source-verified control, expected visible result and fallback. Do not hand the owner unexplained developer commands, commit reconciliation or generic verification work. If the required control is absent, call it a product delivery gap and prepare the bounded executor work package.
+
+Keep engineering evidence in an appendix and keep all active lanes in the detailed report. Select the owner-facing three by gigs, revenue and shared dependencies. Consume actual existing task results and saved reports; compare run IDs/timestamps before treating a result as latest. Do not repeat resolved issues from old summaries. Delivery being unknown must not be called confirmed delivery. Quiet notification settings must not erase a durable completion/handoff record.
+
+Preserve existing task IDs, schedules and ownership. Drive Watch performs bounded organization; Router/Worker use the existing master research workbook; Morning Coordination checks downstream completion; Production Smoke Test reports application failures separately from network/access failures. No new duplicate jobs. Tasks must not silently become autonomous coding or deployment executors.
+
+### Work continuity and definition of delivery
+An old one-shot computer-sync task finished blocked; it is not current synchronization. Connect an actual authorized executor to each relevant computer before claiming local audit, safe dirty-work capture or cross-device restore. Record exact repo, branch, base/HEAD, worktree state, preservation, tests, resume action, dependencies and guide in existing continuity records. Private media stays on its existing approved storage; only safe code/checkpoints belong in Git. Passing a commit between computers does not synchronize attached music drives or device settings.
+
+A workflow is delivered when it works in its declared environment, connects to the existing downstream records, survives restart/recovery, has an accurate operator guide, and a relevant operator can complete the normal task without developer intervention. Software, installed-device and live-event verification remain separate evidence. Keep VINCE, Party Hub/Jukebox, Booth Console, Motion games, Magic Scanner/EVENTSiBooth and HQ gig preparation in scope alongside the website.
+
+Build work still needs an authorized executor and isolated branch. Use local/disposable testing when hosted isolation is unavailable. No purchase or plan change, merge, Production promotion, schema/data mutation, active room/Host PIN, DNS or destructive action is authorized by this correction. Do not bypass an approval gate to make a report look complete.

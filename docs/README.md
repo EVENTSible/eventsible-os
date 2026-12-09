@@ -20,6 +20,10 @@ Current Site Studio release-safety gate: [October 25 backup, deployment-control 
 
 These are policy and operator-help additions. The dated release evidence below remains historical and is not reverified by this documentation change.
 
+## December 8 operating delivery correction
+
+Read the December 8 correction in [shared build and delivery rules](decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md), then [source-verified delivery gaps and first work package](operations/EVENTSIBLE_UNIFIED_DELIVERY_2026-12-08.md). The work package documents limited Site Studio coverage, owner asset-review gaps, bounded Drive filing, readable morning actions and continuity acceptance. It is not another master tracker. Dated release statements remain historical evidence until current source/deployment verification; pending photo PRs are Preview only.
+
 ## Current Production Release Evidence
 
 Current Site Studio Preview work: [Vercel Pro release verification](integrations/SITE_STUDIO_VERCEL_PRO_2026-10-23.md). This does not change Production status.
