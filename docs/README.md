@@ -10,6 +10,10 @@
 
 This folder is the source of truth for cross-system EVENTSible documentation. App repositories may keep app-specific setup, status, and implementation docs, but ecosystem ownership, domain routing, roadmap order, and system-of-record decisions belong here.
 
+## December 8 operating delivery correction
+
+Read the [shared operating directive](operations/EVENTSible_Operating_Directive_2026-12-07.md), including its December 8 correction, and [source-verified delivery gaps and first work package](operations/EVENTSIBLE_UNIFIED_DELIVERY_2026-12-08.md) before prioritizing. The latter documents limited Site Studio coverage, the owner asset-review gap, bounded Drive filing, readable morning actions and continuity acceptance. It is not another master tracker. Existing dated release statements below remain historical evidence until current source/deployment verification; pending photo PRs are Preview only.
+
 Current Site Studio release-safety gate: [October 25 backup, deployment-control and schema-grant audit](integrations/SITE_STUDIO_RELEASE_SAFETY_2026-10-25.md). The selected target remains [existing Vercel Pro projects](integrations/SITE_STUDIO_VERCEL_PRO_2026-10-23.md). Earlier [Free hosting isolation evidence](integrations/SITE_STUDIO_ISOLATION_2026-10-23.md) remains historical.
 
 ## Current Production Release Evidence
