@@ -3,7 +3,7 @@
 - Owner direction: December 7, 2026.
 - Authority: this repository's docs/README.md; current source and deployment evidence override dated summaries.
 - Status: proposed repository rollout until the containing PR is merged. This document grants no merge or Production approval.
-- The saved EVENTSible_Operating_Directive_2026-12-07.md is the originating handoff. This is the repository-maintained operational policy.
+- The [saved EVENTSible Operating Directive](https://chatgpt.com/library?file_id=libfile_fde3_f-c9afa6d267d08191a9d3569daf7a01f8_42f4a4692c9081918e7ea033ab68e3fc&account_id=personal) contains the originating owner directions, including the December 10 update. Use this repository-maintained policy for source work.
 
 ## Start and finish
 Before code work verify folder, package.json, applicable AGENTS.md, remotes, Production branch, local/remote HEAD, baseline ancestry, worktree state and Vercel linkage. Preserve dirty/unrelated work. Use an isolated branch/worktree. Read the canonical hub/current-scope reconciliation and current app docs.

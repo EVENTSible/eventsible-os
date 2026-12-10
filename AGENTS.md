@@ -10,7 +10,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # EVENTSible shared operating rules
 
-Before any EVENTSible task, read [docs/README.md](docs/README.md) and [the shared build and delivery rules](docs/decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md).
+Before any EVENTSible task, read [docs/README.md](docs/README.md) and [the shared build and delivery rules](docs/decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md). For HQ operator work, match the current deployment and role to the [HQ operator guide](docs/operations/HQ_OPERATOR_GUIDE_2026-12-07.md).
 
 Every changed workflow needs a source-accurate versioned operator guide and a safe resumable checkpoint. Existing owner media on local/removable drives is approved for internal indexing, testing and playback; do not repeat track-level permission checks. Preserve originals, current ownership boundaries, live-event controls and explicit release/data approval gates. Report current source, Preview, Production and physical verification separately.
 

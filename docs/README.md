@@ -14,7 +14,7 @@ Current Site Studio release-safety gate: [October 25 backup, deployment-control 
 
 ## Shared operating rules and operator help
 
-- [December 7 shared build and delivery rules](decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md)
+- [Shared build and delivery rules](decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md) and [December 10 Codex workflow](decisions/EVENTSIBLE_SHARED_OPERATING_RULES_2026-12-07.md#december-10-shared-codex-workflow-and-handoff)
 - [HQ operator guide: current Production and pending Preview differences](operations/HQ_OPERATOR_GUIDE_2026-12-07.md)
 - [Operator guide template](operations/OPERATOR_GUIDE_TEMPLATE.md)
 
