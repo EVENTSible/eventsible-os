@@ -17,3 +17,9 @@ Every changed workflow needs a source-accurate versioned operator guide and a sa
 Keep the framework-generated instruction block above intact.
 
 Read the December 8 correction in the same shared rules and [current delivery gaps/work package](docs/operations/EVENTSIBLE_UNIFIED_DELIVERY_2026-12-08.md). A completed report, CI build or Preview is not an operator-verified Production workflow. Save exact source/worktree/test/guide/resume evidence in existing continuity records. Do not turn missing owner controls into unexplained owner homework.
+
+## Development, operator QA and delivery
+
+- Keep authorized development and operator or device QA separate. If sign-in, a PIN, hardware or approval blocks a check, record the exact resume point and continue independent work within scope. Start measured QA when prerequisites are ready and report actual sample counts.
+- For each new or materially changed operator workflow, update the existing versioned guide with exact launch and control labels, visible outcomes, offline limits, recovery and handoff. Record what was exercised.
+- End every substantive handoff with **FILES TO SHARE WITH CHATGPT**. List the report, the applicable guide and minimal sanitized evidence under Required or Optional with exact paths or links. Name the computer holding local files, state when no upload is needed, and include only approved packages.
