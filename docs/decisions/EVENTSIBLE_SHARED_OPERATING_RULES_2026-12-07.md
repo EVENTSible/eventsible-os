@@ -109,3 +109,39 @@ Storage cleanup belongs in the same review flow. Distinguish exact byte duplicat
 Carrd at https://eventsible.carrd.co/ is the existing printed-business-card QR destination. Preserve that exact destination and the roughly1,000 already printed cards. Improve it as a mobile customer funnel into the existing public site, quote/inquiry and Builder; keep live-guest entry separate and social links secondary. Do not create a second CRM/form system there or expose private HQ controls. Carrd remains editable through Carrd, while OS Site Studio owns its supported public-content workflow. Do not promise automatic Site Studio control of Carrd without an actual integration.
 
 Live Carrd link review found the current Website button points to eventsible574.com, DJ Service Event Form to firstfamdjs.com, quote through a Google-wrapped GigSalad URL, and footer Email to199XSound@gmail.com despite the heading showingfirstfamdjs@gmail.com. These are observations, not authority to silently replace contact records or publish changes. Prepare concrete copy/layout/link updates; verify intended destinations and contact registry before publication. No reprint, domain change or paid upgrade is required merely to prepare the redesign. Account/editor access and actual plan tier remain unverified.
+
+## December 10 shared Codex workflow and handoff
+
+Apply this workflow to EVENTSible development, research, documentation, release review and device QA. Use the existing project guide and Continuity record for the app. Keep the scope of each delivery proportional to the change. A small fix can have a short handoff. A changed operator workflow needs matching instructions.
+
+### Keep development moving when operator QA is blocked
+
+- **Development and preparation.** Continue authorized work that is independent of the blocker. Examples include source review, isolated fixtures, focused tests, code or documentation already in scope, sanitized evidence, and preparing a checkpoint or candidate package. Keep changes away from any build under active rehearsal. If the next change depends on the blocked result, preserve the checkpoint and stop that dependent work.
+- **Operator and device QA.** Use the exact app build, isolated environment or approved room, account role, and hardware or operator required by the test. Preserve action-time approvals. Prepare the start screen, expected result, safe exit and handback before the operator joins.
+- **When access is missing.** After a bounded preflight, mark the affected step WAITING FOR OPERATOR, ACCESS BLOCKED, or APPROVAL REQUIRED. Capture the exact missing action, build and resume point, then switch to independent in-scope work. Preserve and close any task-owned session only when authorized and safe. End with a checkpoint when no independent work remains. Keep setup and gate wait separate from measured QA. Start the test clock only after prerequisites are visibly ready, and report the actual sample counts. Zero samples means the test did not run.
+
+VINCE example: the December 10 native candidate reached a locked synthetic Host gate, with zero measured requests and zero measured Host returns. Prepare a separate safe candidate or review while the operator step stays pending. A replacement package needs its own applicable approval. See the [December 10 VINCE rehearsal report](https://chatgpt.com/library?file_id=libfile_fde3_f-30f93f2cd7908191a75656af20fad87c_42f4a4692c9081918e7ea033ab68e3fc&account_id=personal).
+
+### End with the same usable handoff
+
+For each substantive task, update its existing handoff or Continuity record. Include where work stopped, source/branch/base/HEAD or artifact version, where it was tested, what actually passed/failed or remains blocked, the exact next step, and the person or machine that can take it. Preserve dirty work and recovery instructions where relevant. Use explicit software, Preview, Production, installed-device and operator evidence labels as applicable.
+
+Always end the substantive task report with **FILES TO SHARE WITH CHATGPT**. List the actual file or verified link to the main report first, then the matching operator guide and smallest useful sanitized evidence if applicable. Use **Required** and **Optional** labels, exact filenames and paths or links, and a short purpose for each. Include a build ZIP only when the next task needs it and it is cleared for that destination. Tell Trav which machine holds a local file. If the report or guide is already directly connected and available to the receiving chat, link it and state that no re-upload is needed. For a chat-only result, state that there are no files to attach. Keep secrets, PINs, private logs, customer data and unrelated media out of shared handoffs.
+
+### Deliver an operator guide when the experience changes
+
+Update the existing versioned guide for the build. Start with the actual device, version, launch entry and role. Give numbered steps using current screen and button labels. Cover first successful use, normal event workflow, outputs and attachments, what works offline, common problems, safe recovery, shutdown and handoff. Show the expected result at each decision point. Add sanitized screenshots when they make a control easier to find. Record which steps were read from source, checked in the app, or tested by a person on the target device. Use the Magic Scanner style of setup-through-shutdown walkthrough for every new or materially changed operator workflow. For minor changes, update only the affected steps or link the current guide.
+
+### Adopt through existing instruction entry points
+
+Keep this directive as the shared policy handoff. Carry the change into the existing repository policy rollout rather than creating a competing playbook. Use root or app-specific AGENTS.md instructions to make this behavior automatic in source work. Preserve existing framework instructions and app-specific rules. Use Codex home guidance for personal defaults on the environments that support it, and the existing ChatGPT Project instructions for related chats. Each setup requires its own read-only adoption check.
+
+Suggested short instruction for the active EVENTSible repo or Project:
+
+> For substantive EVENTSible work, follow the shared operating directive and the app's current guide. Separate independent development from operator, device and approval-gated QA. When gated, record the exact resume point and continue safe in-scope work. Count only actual measured QA. Deliver a version-matched step-by-step guide for changed operator workflows. Finish with FILES TO SHARE WITH CHATGPT, exact Required/Optional paths or links, and the next action.
+
+Record rollout as verified only after a fresh task can identify the rule it read, show what it would do when an operator step is blocked, point to the current guide, and produce a usable file list. Check this in each actual repo/worktree, connected machine or Project before claiming coverage. Use existing rollout PRs and Continuity records. This update defines the standard and grants no app, environment, release or operator approval.
+
+### Magic Scanner / EVENTSiBooth guide discovery
+
+The existing `EVENTSible/eventsible-pinata-party` source contains the [Magic Scanner Event Runbook](https://github.com/EVENTSible/eventsible-pinata-party/blob/main/EVENT_READY_RUNBOOK.md). It describes the local Piñata pilot, including event setup, scanner/display operation, LAN fallback, restart and a physical go/no-go. The later Celebr8 handoff identifies `READ FIRST - Celebr8.md` in its Windows quick-setup package. Its reported revision is unavailable from the connected remote. Confirm the actual Windows checkout and build-specific guide before adding local instructions or using the newer package at an event.
