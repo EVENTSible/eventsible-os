@@ -5,6 +5,7 @@ import {
   issueStudioCapability,
   readPreviewBody,
   studioFrameOrigin,
+  studioSigningSecret,
 } from "@/lib/site-studio-preview-session.mjs";
 
 export const runtime = "nodejs";
@@ -49,7 +50,7 @@ export async function POST(request: NextRequest) {
         channel: input.channel,
         frameNonce: input.frameNonce,
       },
-      process.env.SUPABASE_SERVICE_ROLE_KEY,
+      studioSigningSecret(),
     );
     return NextResponse.json(result, { headers });
   } catch {
