@@ -2,6 +2,12 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 
 const UUID = /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i;
 export const PREVIEW_LIFETIME_SECONDS = 90;
+export function studioSigningSecret(env = process.env) {
+  // Hosted Preview must not require or fall back to a database administrator key.
+  if (env.VERCEL_ENV === "preview")
+    return env.EVENTSIBLE_SITE_STUDIO_PREVIEW_SIGNING_SECRET;
+  return env.SUPABASE_SERVICE_ROLE_KEY;
+}
 export async function readPreviewBody(request, limit) {
   const reader = request.body?.getReader();
   if (!reader) throw new Error("Missing preview request");
@@ -48,8 +54,14 @@ export function studioFrameOrigin(env = process.env) {
 export function allowedStudioIssuer(origin, env = process.env) {
   const exact = exactOrigin(origin);
   if (!exact) return false;
+  const previewIssuer = exactOrigin(env.EVENTSIBLE_SITE_STUDIO_OWNER_PREVIEW_URL);
   return (
     (env.VERCEL_ENV === "production" && exact === "https://eventsible.biz") ||
+    (env.VERCEL_ENV === "preview" &&
+      previewIssuer &&
+      new URL(previewIssuer).hostname.startsWith("eventsible-") &&
+      new URL(previewIssuer).hostname.endsWith(".vercel.app") &&
+      exact === previewIssuer) ||
     (!!env.VERCEL_URL && exact === exactOrigin(`https://${env.VERCEL_URL}`))
   );
 }

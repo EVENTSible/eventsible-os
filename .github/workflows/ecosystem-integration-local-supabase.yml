@@ -279,6 +279,18 @@ jobs:
       - name: Run Site Studio owner browser verification
         run: node scripts/site-studio-browser-verify.mjs
 
+      - name: Prepare guarded HQ photo Preview source
+        run: npm run release:prepare -- .media-free-release-hq-photos
+
+      - name: Preserve guarded HQ source without environment or build output
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: hq-real-photos-prepared-source
+          path: .media-free-release-hq-photos/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 2
+
       - name: Upload sanitized Data Readiness evidence
         if: always()
         uses: actions/upload-artifact@v4
